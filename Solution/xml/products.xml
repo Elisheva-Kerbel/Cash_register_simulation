@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProduct xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Product>
+		<Id>1005</Id>
+		<Name>נרות דקורטיביים לחג</Name>
+		<Category>Holiday</Category>
+		<Price>22</Price>
+		<QuantityInStock>29</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1006</Id>
+		<Name>שעון קיר יוקרתי מעוצב בסגנון אירופאי</Name>
+		<Category>BirthDay</Category>
+		<Price>200</Price>
+		<QuantityInStock>14</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1007</Id>
+		<Name>בושם מפנק לאישה בניחוח רוזמרין</Name>
+		<Category>Wife</Category>
+		<Price>550</Price>
+		<QuantityInStock>40</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1008</Id>
+		<Name>כיסוי חלות - המתנה המושלמת לחג</Name>
+		<Category>Holiday</Category>
+		<Price>369.9</Price>
+		<QuantityInStock>25</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1009</Id>
+		<Name>מסגרת תמונה מעוצבת לאירוע</Name>
+		<Category>Holiday</Category>
+		<Price>100</Price>
+		<QuantityInStock>29</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1010</Id>
+		<Name>סט בשמים ממותג לחג</Name>
+		<Category>Holiday</Category>
+		<Price>300</Price>
+		<QuantityInStock>20</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1011</Id>
+		<Name>צמיד מתנה מעוצב לאישה</Name>
+		<Category>Wife</Category>
+		<Price>20</Price>
+		<QuantityInStock>0</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1012</Id>
+		<Name>אלבום תמונות מעוצב ליום הולדת</Name>
+		<Category>BirthDay</Category>
+		<Price>50</Price>
+		<QuantityInStock>20</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1013</Id>
+		<Name>מנורת לילה דקורטיבית ליום הולדת</Name>
+		<Category>BirthDay</Category>
+		<Price>305</Price>
+		<QuantityInStock>2</QuantityInStock>
+	</Product>
+	<Product>
+		<Id>1014</Id>
+		<Name>ערכת ספא מפנקת לחג</Name>
+		<Category>Holiday</Category>
+		<Price>150</Price>
+		<QuantityInStock>45</QuantityInStock>
+	</Product>
+</ArrayOfProduct>
